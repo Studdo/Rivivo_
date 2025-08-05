@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiVivo - Richiedi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<nav>
+    <div class="logo">RiVivo</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="richiedi.html">Richiedi</a></li>
+        <li><a href="vendi.html">Vendi</a></li>
+    </ul>
+</nav>
+
+    <section class="form-link">
+        <h2>Richiedi un prodotto</h2>
+        <form class="custom-form">
+            <label for="prodotto">Prodotto desiderato:</label>
+            <input type="text" id="prodotto" name="prodotto" required>
+            <label for="categoria">Categoria:</label>
+            <select id="categoria" name="categoria" required>
+                <option value="">Seleziona</option>
+                <option value="tecnologia">Tecnologia</option>
+                <option value="lusso">Beni/Orologi di Lusso</option>
+            </select>
+            <label for="budget">Budget massimo (€):</label>
+            <input type="number" id="budget" name="budget" required>
+            <label for="dettagli">Preferenze o dettagli:</label>
+            <textarea id="dettagli" name="dettagli" rows="4"></textarea>
+            <label for="foto">Carica una foto esempio (opzionale):</label>
+            <input type="file" id="foto" name="foto" accept="image/*">
+            <label for="email">Tua email:</label>
+            <input type="email" id="email" name="email" required>
+            <button type="submit">Invia richiesta</button>
+        </form>
+    </section>
+    
+<footer>
+    <p>© 2025 RiVivo. Tutti i diritti riservati. | info@rivivo.it</p>
+</footer>
+
+</body>
+</html>
